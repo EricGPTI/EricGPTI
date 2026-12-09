@@ -1,10 +1,9 @@
-
 <!-- HEADER -->
 
 <h1 align="center">Eric Gomes</h1>
 
 <h3 align="center">
-AI Engineering | Data Science | Software Engineering | Forward Deployed AI
+Systems Analyst @ LM Systems | Backend Python Developer | AI Engineering | Data Science
 </h3>
 
 <p align="center">
@@ -32,20 +31,7 @@ AI Engineering | Data Science | Software Engineering | Forward Deployed AI
 
 ## 👨‍💻 About Me
 
-I am a Python Software Engineer, Tech Lead, and Data Science professional
-with experience building scalable applications, distributed systems,
-data-driven solutions, and business-critical platforms.
-
-My professional background combines software architecture, artificial
-intelligence, machine learning, cloud computing, and technical leadership.
-
-I am particularly interested in bridging the gap between AI research
-and real-world production systems, transforming complex business
-problems into reliable, measurable, and scalable solutions.
-
-Currently pursuing a Master's degree in Medical Biotechnology at
-São Paulo State University (UNESP), researching machine learning
-applications for the early detection of colorectal cancer.
+I am a Backend Python Developer and Systems Analyst at LM Systems (since February 2025, part-time, PJ), where I design scalable architectures and build CI/CD pipelines. Previously, at Wipro for Hapvida, I built machine learning models and LLM APIs on medical reports, including a FastAPI service that separates organs in plain-text reports. I am pursuing a Master's degree in Medical Biotechnology R&D at São Paulo State University (UNESP), researching AI for colorectal cancer identification. English: professional working proficiency (B2).
 
 - 🧠 Artificial Intelligence and Machine Learning
 - 📊 Data Science and Statistical Modeling
@@ -53,7 +39,7 @@ applications for the early detection of colorectal cancer.
 - 🤖 Generative AI and Intelligent Applications
 - ☁️ Cloud Computing and Production Infrastructure
 - 🔬 Applied Scientific Research
-- 🚀 Product Engineering and Technical Leadership
+- 🚀 Product Engineering
 
 ---
 
@@ -118,7 +104,6 @@ applications for the early detection of colorectal cancer.
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
@@ -128,9 +113,10 @@ applications for the early detection of colorectal cancer.
 ### Artificial Intelligence & Data Science
 
 <p>
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ML%2FAI-7C3AED?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -144,8 +130,6 @@ applications for the early detection of colorectal cancer.
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white"/>
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white"/>
@@ -154,15 +138,24 @@ applications for the early detection of colorectal cancer.
 ### Cloud, DevOps & Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker_Swarm-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Harbor-60B932?style=for-the-badge&logo=harbor&logoColor=white"/>
   <img src="https://img.shields.io/badge/Portainer-13BEF9?style=for-the-badge&logo=portainer&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
+
+### Secondary Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
 ### Architecture & Engineering Practices
@@ -171,37 +164,16 @@ applications for the early detection of colorectal cancer.
 `Multi-Tenant Architecture` · `System Design` ·
 `API Integration` · `Software Architecture` ·
 `Observability` · `Container Orchestration` ·
-`Agile Development` · `Technical Leadership`
+`Agile Development` · `CI/CD`
+
+- English — professional working proficiency (B2)
 
 ---
 
 ## 💼 Professional Experience
 
-### Tech Lead & Python Software Engineering
-
-- Design and development of business-critical software applications.
-- Technical leadership and software architecture.
-- Development of scalable, multi-tenant backend systems.
-- Integration of enterprise applications and external APIs.
-- Distributed infrastructure and container orchestration.
-- Asynchronous processing and event-driven communication.
-- Production troubleshooting, observability, and system reliability.
-
-### Data Science
-
-- Professional experience in enterprise and healthcare environments,
-  including Wipro and Hapvida.
-- Application of statistical and analytical methods to business problems.
-- Data exploration, preprocessing, and analytical modeling.
-- Development of data-driven solutions.
-
-### SaaS Product Engineering
-
-- End-to-end development of SaaS products.
-- Translation of business requirements into technical solutions.
-- Development of CRM, automation, and business management platforms.
-- Integration of communication channels and external services.
-- Continuous product improvement based on real-world user feedback.
+### Systems Analyst — LM Systems (Feb 2025 – Present, part-time, PJ) — Scalable architectures and CI/CD pipelines.
+### Backend Python Developer / Data Scientist — Wipro (for Hapvida) — Machine learning models and LLM APIs on medical reports; FastAPI service separating organs in plain-text reports.
 
 ---
 
